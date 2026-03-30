@@ -1,7 +1,21 @@
 # Slack Reaction Icon Generator
 
+[![GitHub stars](https://img.shields.io/github/stars/masanao-ohba/slack-reaction-icon-generator)](https://github.com/masanao-ohba/slack-reaction-icon-generator/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/masanao-ohba/slack-reaction-icon-generator)](https://github.com/masanao-ohba/slack-reaction-icon-generator/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/masanao-ohba/slack-reaction-icon-generator)](https://github.com/masanao-ohba/slack-reaction-icon-generator/issues)
+[![GitHub license](https://img.shields.io/github/license/masanao-ohba/slack-reaction-icon-generator)](https://github.com/masanao-ohba/slack-reaction-icon-generator/blob/main/LICENSE)
+
 Slackリアクションアイコン（カスタム絵文字）を生成するツール。
 文字列を指定するだけで、Slackのライトモード・ダークモードどちらでも視認性の良い128x128pxの画像を生成します。
+
+## 動作環境
+
+> **Note:** 現在macOS専用です。デフォルトのフォントプリセットはmacOSのシステムフォント（ヒラギノ角ゴシック、ヒラギノ丸ゴシック）を使用しています。
+> 他のOSで使用する場合は `patterns.py` のフォントパスを環境に合わせて変更してください。
+
+- macOS
+- Python 3.8+
+- [mise](https://mise.jdx.dev/) + [uv](https://docs.astral.sh/uv/)
 
 ## セットアップ
 
